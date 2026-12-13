@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Duality Bot'un işlediği veriler, kullanım amaçları, saklama ve silme hakkında bilgi.">
+  <title>Duality Bot — Gizlilik Politikası</title>
+  <style>
+    :root{color-scheme:light dark;font:16px/1.65 system-ui,sans-serif}body{max-width:820px;margin:4rem auto;padding:0 1.25rem}h1,h2{line-height:1.2}header{margin-bottom:2rem}small{opacity:.75}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Duality Bot Gizlilik Politikası</h1>
+    <p>Son güncelleme: 13 Aralık 2026</p>
+    <p>Bu politika Duality Bot'un Discord sunucularında kullanımı sırasında işlediği verileri açıklar.</p>
+  </header>
+
+  <h2>1. Veri sorumlusu ve iletişim</h2>
+  <p>Botun sahibi ve işleticisi <strong>Sarp Tulga Hançerli — Duality</strong>'dir. Gizlilik, erişim ve silme talepleri için <a href="mailto:dualityresmi@gmail.com">dualityresmi@gmail.com</a> adresine yazabilirsiniz.</p>
+
+  <h2>2. İşlenen veriler</h2>
+  <p>Botun etkin özelliklerine ve sunucu yöneticisinin ayarlarına bağlı olarak aşağıdaki veriler işlenebilir:</p>
+  <ul>
+    <li>Discord sunucu, kullanıcı, kanal ve rol kimlikleri;</li>
+    <li>sunucu ayarları, moderasyon rolleri, log kanalları, AutoMod filtreleri ve koruma yapılandırmaları;</li>
+    <li>moderasyon vakaları: işlem türü, hedef kullanıcı ve işlemi yapan moderatör kimlikleri, gerekçe, puan, zaman, süre ve vaka durumu;</li>
+    <li>cezaya itiraz bilgileri: itiraz nedeni, inceleme durumu, yanıtı ve ilgili Discord mesaj/kanal kimlikleri;</li>
+    <li>ticket kayıtları: ticket sahibi ve görevli kimlikleri, kategori, konu, durum, kapanış nedeni, puan ve zaman bilgileri; destek notları ve not içerikleri;</li>
+    <li>AutoMod kontrollerini çalıştırmak için Discord mesaj içeriği. İhlal günlüğü etkinse eşleşen içerik, sunucunun ayarladığı Discord log kanalına da gönderilebilir;</li>
+    <li>ticket dökümü istenirse, ticket kanalındaki mesaj metinleri, görünen adlar, zamanlar, ek bağlantıları ve embed içerikleri. Ayara bağlı olarak döküm kullanıcıya DM ile veya yapılandırılmış Discord kanalına gönderilebilir.</li>
+  </ul>
+  <p>Bot, mesaj içeriğini SQLite veritabanına sürekli arşivlemek üzere tasarlanmamıştır; ancak AutoMod logları ve ticket dökümleri içeriği Discord'a gönderebilir. Botun izinleri ve etkinleştirdiğiniz özellikler hangi verilere erişebileceğini etkiler.</p>
+
+  <h2>3. Verileri neden kullanıyoruz?</h2>
+  <p>Veriler moderasyon ve güvenlik özelliklerini çalıştırmak, sunucu yapılandırmasını hatırlamak, cezaları ve itirazları yönetmek, destek ticket'larını yürütmek, komutlara yanıt vermek ve hizmetin güvenliğini sağlamak için kullanılır.</p>
+
+  <h2>4. Saklama süresi ve silme</h2>
+  <p>Kalıcı sunucu yapılandırması, moderasyon vakaları, itirazlar, ticket kayıtları ve destek notları botun çalıştığı VDS üzerindeki <code>data/bot.db</code> SQLite veritabanında saklanır. İncelenen bot kodunda bu kayıtları belirli bir süre sonunda otomatik olarak silen genel bir saklama kuralı yoktur. Puanların hesaplanmasında geçerlilik süresi uygulanabilse de bu, ilgili vaka kaydının veritabanından silindiği anlamına gelmez. Ticket silme işlemi ticket kanalını ve dökümünü Discord'a iletebilir; veritabanındaki ticket kaydını otomatik olarak silmez.</p>
+  <p>Verilerinize erişim veya silme talebi için yukarıdaki e-posta adresine Discord kullanıcı/sunucu kimliğini ve talep edilen kayıt türünü gönderin. Talep, güvenli doğrulama yapıldıktan sonra botun kontrol ettiği kayıtlar bakımından incelenir. Log kanallarındaki mesajlar, ticket dökümleri ve DM'ler Discord üzerinde bulunduğundan, bunların silinmesi için ilgili Discord sunucusunun yöneticisine veya Discord'a da başvurmanız gerekebilir. VDS yedekleri varsa silinme zamanı yedekleme sağlayıcısının saklama takvimine bağlıdır; bot bunu yönetmez.</p>
+
+  <h2>5. Paylaşım ve hizmet sağlayıcıları</h2>
+  <p>Bot, komut ve özellikleri sunmak için Discord API'siyle iletişim kurar. Veritabanı botun çalıştığı VDS'de barındırılır. Moderasyon/AutoMod logları ve ticket dökümleri, sunucu yöneticisinin belirlediği Discord kanallarına veya ayar açıksa ticket sahibine gönderilebilir. İncelenen kodda reklam veya analiz SDK'sı entegrasyonu görülmemiştir.</p>
+
+  <h2>6. Güvenlik ve çocukların verileri</h2>
+  <p>Bot sahibi veritabanına erişimi sınırlamak ve makul güvenlik önlemleri uygulamak için çaba gösterir; çevrimiçi sistemlerde mutlak güvenlik garanti edilemez. Bot özellikle çocuklardan kişisel bilgi toplamayı amaçlamaz. Hassas bilgileri Discord mesajlarına veya ticket'lara yazmayın.</p>
+
+  <h2>7. Değişiklikler</h2>
+  <p>Botun özellikleri veya veri uygulamaları değişirse bu politika güncellenir. Güncel sürüm bu sayfada yayımlanır.</p>
+
+  <p><small>Bu politika, mevcut Duality Bot kaynak kodunun incelenmesine dayanır. Sunucu yöneticileri botun izinlerini, log kanallarını ve ticket ayarlarını kendi ihtiyaçlarına göre yapılandırmalıdır.</small></p>
+</body>
+</html>
